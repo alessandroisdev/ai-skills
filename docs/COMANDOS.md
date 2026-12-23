@@ -42,6 +42,8 @@ Identificar e eliminar inconsistências arquiteturais, duplicações semânticas
 
 - `code-quality-enforcement`
 - `architecture-consistency-audit`
+- `audit-design-system`
+- `website-production-readiness`
 
 ### Etapa 1 — Discovery
 
@@ -120,7 +122,8 @@ Utilize conjuntamente as skills:
 - `reusable-ui-components`;
 - `dry-principle`;
 - `single-source-of-truth`;
-- `code-quality-enforcement`.
+- `code-quality-enforcement`;
+- `audit-design-system`.
 
 Realize uma análise de consistência de todo o frontend do sistema.
 
