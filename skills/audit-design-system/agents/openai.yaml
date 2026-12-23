@@ -1,0 +1,4 @@
+interface:
+  display_name: "Auditoria de Design System"
+  short_description: "Auditoria multistack de consistência de interface"
+  default_prompt: "Use $audit-design-system para auditar todo o projeto, gerar a nota e relatório e comparar com auditorias anteriores."

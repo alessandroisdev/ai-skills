@@ -1,0 +1,31 @@
+{
+  "example_only": true,
+  "scope_key": "example-scope",
+  "surfaces": [
+    {
+      "id": "customers.index",
+      "route_or_template": "/customers",
+      "source": "resources/views/customers/index.blade.php",
+      "variant": "authenticated-admin",
+      "theme": "light",
+      "locale": "pt-BR",
+      "viewport": "375x812",
+      "state": "empty",
+      "status": "unknown",
+      "evidence": "Exemplo ilustrativo: runtime não disponível."
+    }
+  ],
+  "units_by_criterion": {
+    "C09": [
+      {
+        "id": "customers.index:create-action",
+        "status": "fail",
+        "evidence": "Exemplo ilustrativo: resources/views/customers/index.blade.php:42",
+        "reason": "A ação usa variante incompatível com o contrato canônico.",
+        "finding_ids": ["DS-017"]
+      }
+    ]
+  },
+  "exclusions": [{"path": "vendor/", "reason": "Dependência externa; revisar efeito no runtime."}],
+  "notes": "Exemplo de formato, não evidência nem avaliação real. Separar caminho/linha e unidade lógica. Para todos os critérios assessed, listar unidades e calcular fingerprint dos respectivos IDs."
+}

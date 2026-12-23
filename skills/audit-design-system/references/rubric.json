@@ -1,0 +1,517 @@
+{
+  "rubric_version": "1.0.0",
+  "dimensions": [
+    {
+      "id": "D01",
+      "name": "Fundamentos e tokens",
+      "criteria": [
+        {
+          "id": "C01",
+          "weight": 3,
+          "name": "Fonte de verdade",
+          "unit": "Contrato por família de tokens",
+          "test": "Identificar fonte canônica, escopo, semântica e precedência; comprovar integração.",
+          "mode": "static",
+          "applies": "Sempre"
+        },
+        {
+          "id": "C02",
+          "weight": 3,
+          "name": "Uso de cores",
+          "unit": "Uso de cor em UI própria",
+          "test": "Rastrear cor computada até token/contrato; verificar ações, superfícies, texto e feedback; excluir valores primitivos legítimos.",
+          "mode": "mixed",
+          "applies": "Quando há UI visual"
+        },
+        {
+          "id": "C03",
+          "weight": 2,
+          "name": "Tipografia",
+          "unit": "Uso tipográfico semântico",
+          "test": "Comparar famílias, escala, line-height, peso, hierarquia e legibilidade para papel equivalente.",
+          "mode": "mixed",
+          "applies": "Quando há texto"
+        },
+        {
+          "id": "C04",
+          "weight": 2,
+          "name": "Espaçamento e geometria",
+          "unit": "Uso de spacing/radius/borda",
+          "test": "Verificar escalas, grid, bordas, radius e alinhamento, medidas intrínsecas e exceções previstas.",
+          "mode": "mixed",
+          "applies": "Quando há UI visual"
+        },
+        {
+          "id": "C05",
+          "weight": 2,
+          "name": "Elevação e camadas",
+          "unit": "Uso de sombra/z-index/camada",
+          "test": "Comparar níveis, stacking contexts e conflitos reais de menus, modal, toast e sticky.",
+          "mode": "mixed",
+          "applies": "Quando há camadas/elevação"
+        },
+        {
+          "id": "C06",
+          "weight": 2,
+          "name": "Nomenclatura e aliases",
+          "unit": "Família de tokens",
+          "test": "Verificar primitivas, aliases semânticos e valores de componente; detectar redundâncias, ciclos e semântica incorreta.",
+          "mode": "static",
+          "applies": "Sempre avaliar se há fonte reutilizável"
+        }
+      ]
+    },
+    {
+      "id": "D02",
+      "name": "Componentes e reutilização",
+      "criteria": [
+        {
+          "id": "C07",
+          "weight": 3,
+          "name": "Catálogo e contrato",
+          "unit": "Família de componente",
+          "test": "Identificar componente de referência, API, variantes, slots, acessibilidade e estados; avaliar falta de catálogo.",
+          "mode": "static",
+          "applies": "Sempre"
+        },
+        {
+          "id": "C08",
+          "weight": 3,
+          "name": "Reuso efetivo",
+          "unit": "Instância elegível de componente",
+          "test": "Rastrear composição e chamadas; identificar recriações, forks e duplicações evitáveis para função equivalente.",
+          "mode": "static",
+          "applies": "Sempre"
+        },
+        {
+          "id": "C09",
+          "weight": 3,
+          "name": "Ações e hierarquia",
+          "unit": "Instância de ação",
+          "test": "Verificar botões, links, ícones, variantes, tamanho, hierarquia primário/secundário/destrutivo e estados.",
+          "mode": "mixed",
+          "applies": "Quando há ações"
+        },
+        {
+          "id": "C10",
+          "weight": 3,
+          "name": "Campos e formulários",
+          "unit": "Família de campo/interação de formulário",
+          "test": "Verificar label, help, required, erro, disabled, agrupamento, validação, autofill e coerência de entrada.",
+          "mode": "mixed",
+          "applies": "Quando há formulários"
+        },
+        {
+          "id": "C11",
+          "weight": 2,
+          "name": "Conteúdo e dados",
+          "unit": "Instância de componente de dados",
+          "test": "Comparar cards, listas, tabelas, badges, avatares, filtros e paginação com equivalentes.",
+          "mode": "mixed",
+          "applies": "Quando há componentes de dados"
+        },
+        {
+          "id": "C12",
+          "weight": 2,
+          "name": "Composição e encapsulamento",
+          "unit": "Família de componente",
+          "test": "Verificar fronteiras e responsabilidades, estilos encapsulados, props consistentes, overrides suportados e composição sem duplicação.",
+          "mode": "static",
+          "applies": "Sempre"
+        }
+      ]
+    },
+    {
+      "id": "D03",
+      "name": "Padrões e comportamento",
+      "criteria": [
+        {
+          "id": "C13",
+          "weight": 3,
+          "name": "Navegação e orientação",
+          "unit": "Fluxo de navegação",
+          "test": "Verificar shell, menus, breadcrumbs quando necessários, item ativo, rotas, títulos e recuperação de contexto.",
+          "mode": "mixed",
+          "applies": "Quando há navegação"
+        },
+        {
+          "id": "C14",
+          "weight": 3,
+          "name": "CRUD e fluxos equivalentes",
+          "unit": "Tipo de fluxo por módulo",
+          "test": "Comparar listagem, criação, detalhes, edição, filtro, confirmação e ação em massa; verificar coerência da ação e retorno.",
+          "mode": "mixed",
+          "applies": "Quando há fluxos equivalentes"
+        },
+        {
+          "id": "C15",
+          "weight": 3,
+          "name": "Feedback e erros",
+          "unit": "Estado de feedback por fluxo",
+          "test": "Verificar loading, sucesso, erro, validação, prevenção de duplicidade, retry e mensagens acionáveis.",
+          "mode": "mixed",
+          "applies": "Quando há ações/estados assíncronos"
+        },
+        {
+          "id": "C16",
+          "weight": 2,
+          "name": "Empty e dados extremos",
+          "unit": "Estado vazio/extremo por tela",
+          "test": "Verificar zero resultados, primeiro acesso, dados longos, muitos dados, ausência e skeleton pertinente.",
+          "mode": "mixed",
+          "applies": "Quando há conteúdo dinâmico"
+        },
+        {
+          "id": "C17",
+          "weight": 2,
+          "name": "Overlays e interrupções",
+          "unit": "Instância de overlay/diálogo",
+          "test": "Verificar modalidade, foco, fechamento, scroll, confirmações proporcionais e preservação do contexto.",
+          "mode": "mixed",
+          "applies": "Quando há overlays"
+        },
+        {
+          "id": "C18",
+          "weight": 2,
+          "name": "Estados e permissões",
+          "unit": "Estado relevante por fluxo",
+          "test": "Verificar default/hover/focus/disabled/processing, sessão e UI por permissões quando aplicável; não confundir UI com autorização backend.",
+          "mode": "mixed",
+          "applies": "Quando há controles ou estados diferenciados"
+        }
+      ]
+    },
+    {
+      "id": "D04",
+      "name": "Layout e responsividade",
+      "criteria": [
+        {
+          "id": "C19",
+          "weight": 2,
+          "name": "Estrutura de página",
+          "unit": "Template/tela",
+          "test": "Verificar shell, containers, regiões, títulos, ações e grid canônicos; diferenças específicas justificadas.",
+          "mode": "mixed",
+          "applies": "Sempre"
+        },
+        {
+          "id": "C20",
+          "weight": 2,
+          "name": "Escalas de viewport",
+          "unit": "Tela × classe de viewport",
+          "test": "Verificar reflow, adaptação e breakpoints; evitar clipping, scroll horizontal indevido e perda de funções.",
+          "mode": "runtime",
+          "applies": "Quando há UI em viewport variável"
+        },
+        {
+          "id": "C21",
+          "weight": 2,
+          "name": "Alinhamento e ritmo",
+          "unit": "Tela/variante de layout",
+          "test": "Examinar spacing visual, contraste de densidade, hierarquia e alinhamento de regiões equivalentes.",
+          "mode": "mixed",
+          "applies": "Sempre"
+        },
+        {
+          "id": "C22",
+          "weight": 2,
+          "name": "Rolagem e elementos fixos",
+          "unit": "Tela/variante com rolagem ou sticky",
+          "test": "Testar conteúdo acessível, cabeçalhos fixos, overflow, focus scroll e overlays em viewport reduzido.",
+          "mode": "runtime",
+          "applies": "Quando há scroll/elementos fixos"
+        },
+        {
+          "id": "C23",
+          "weight": 2,
+          "name": "Densidade e dados longos",
+          "unit": "Tela × cenário de conteúdo extremo",
+          "test": "Testar truncamento seguro, wrap, tabelas e acesso ao conteúdo completo.",
+          "mode": "runtime",
+          "applies": "Quando há conteúdo variável"
+        },
+        {
+          "id": "C24",
+          "weight": 2,
+          "name": "Layouts especiais",
+          "unit": "Template especializado",
+          "test": "Verificar auth, erro, fullscreen, impressão, e-mail, público/admin quando existentes; respeitar contratos próprios.",
+          "mode": "mixed",
+          "applies": "Quando há layouts especiais"
+        }
+      ]
+    },
+    {
+      "id": "D05",
+      "name": "Acessibilidade e interação",
+      "criteria": [
+        {
+          "id": "C25",
+          "weight": 3,
+          "name": "Semântica e nome acessível",
+          "unit": "Controle ou região semântica",
+          "test": "Verificar elementos nativos, landmarks, headings, nome, role, value, labels programáticos e ARIA válida.",
+          "mode": "mixed",
+          "applies": "Sempre"
+        },
+        {
+          "id": "C26",
+          "weight": 3,
+          "name": "Teclado e foco",
+          "unit": "Fluxo interativo",
+          "test": "Testar ordem, foco visível, ausência de trap indevido, restauração e operar sem mouse.",
+          "mode": "runtime",
+          "applies": "Quando há interação"
+        },
+        {
+          "id": "C27",
+          "weight": 3,
+          "name": "Contraste e uso de cor",
+          "unit": "Par de cores efetivo por estado relevante",
+          "test": "Medir cores computadas; WCAG AA quando aplicável (4,5:1 texto normal, 3:1 grande; 3:1 componentes relevantes); informação não só por cor.",
+          "mode": "runtime",
+          "applies": "Quando há UI visual"
+        },
+        {
+          "id": "C28",
+          "weight": 2,
+          "name": "Alvos e interação alternativa",
+          "unit": "Controle interativo",
+          "test": "Testar tamanho/espaçamento de alvos, alternativas para gesto, hover/foco e conteúdo acionável.",
+          "mode": "mixed",
+          "applies": "Quando há interação"
+        },
+        {
+          "id": "C29",
+          "weight": 2,
+          "name": "Reflow, zoom e texto",
+          "unit": "Tela × cenário de ampliação",
+          "test": "Verificar zoom, reflow, espaçamento de texto e persistência de informação/funcionalidade; respeitar exceções pertinentes.",
+          "mode": "runtime",
+          "applies": "Quando há UI visual"
+        },
+        {
+          "id": "C30",
+          "weight": 1,
+          "name": "Anúncios e movimento",
+          "unit": "Componente dinâmico/animação",
+          "test": "Verificar mensagens de status acessíveis, live regions quando pertinentes e reduced motion, controle de animações.",
+          "mode": "mixed",
+          "applies": "Quando há atualização dinâmica ou movimento"
+        }
+      ]
+    },
+    {
+      "id": "D06",
+      "name": "Temas, identidade e conteúdo",
+      "criteria": [
+        {
+          "id": "C31",
+          "weight": 2,
+          "name": "Identidade aplicada",
+          "unit": "Superfície/módulo",
+          "test": "Comparar marca, linguagem visual e aplicação de logotipo quando previstos; evitar impor gosto.",
+          "mode": "mixed",
+          "applies": "Sempre"
+        },
+        {
+          "id": "C32",
+          "weight": 2,
+          "name": "Tema e aliases",
+          "unit": "Token/variante por tema",
+          "test": "Verificar mapeamento e fallback, semântica, contraste, consistência de dark/light ou white-label declarados.",
+          "mode": "mixed",
+          "applies": "Quando há temas/white-label suportados"
+        },
+        {
+          "id": "C33",
+          "weight": 2,
+          "name": "Iconografia",
+          "unit": "Uso de ícone",
+          "test": "Comparar família, peso, escala, alinhamento, decoração vs. ação, alternativa acessível e significado.",
+          "mode": "mixed",
+          "applies": "Quando há ícones"
+        },
+        {
+          "id": "C34",
+          "weight": 2,
+          "name": "Microcopy e terminologia",
+          "unit": "Grupo de mensagens de função equivalente",
+          "test": "Verificar termos, rótulos, tom, feedback, clareza, formatação e mensagens acionáveis.",
+          "mode": "mixed",
+          "applies": "Quando há texto de interface"
+        },
+        {
+          "id": "C35",
+          "weight": 2,
+          "name": "I18n e formatação",
+          "unit": "Tela × locale relevante",
+          "test": "Verificar extração/tradução quando suportada, plural, data, moeda, números, expansão e RTL se previsto.",
+          "mode": "mixed",
+          "applies": "Quando há múltiplos locales ou localização de valores"
+        },
+        {
+          "id": "C36",
+          "weight": 2,
+          "name": "Gráficos e imagens",
+          "unit": "Componente visual/informativo",
+          "test": "Verificar cores semânticas, legendas, unidades, alternativas, tratamento de imagens e leitura clara.",
+          "mode": "mixed",
+          "applies": "Quando há gráficos/imagens informativas"
+        }
+      ]
+    },
+    {
+      "id": "D07",
+      "name": "Engenharia e integração",
+      "criteria": [
+        {
+          "id": "C37",
+          "weight": 2,
+          "name": "Integração de estilos",
+          "unit": "Entrada de estilos por aplicação",
+          "test": "Verificar ordem de carga, build efetivo, imports, configuração de framework e integração de tokens.",
+          "mode": "static",
+          "applies": "Sempre"
+        },
+        {
+          "id": "C38",
+          "weight": 2,
+          "name": "Cascata e overrides",
+          "unit": "Override/seletor customizado elegível",
+          "test": "Investigar specificity, !important, inline e vazamento global; aprovar exceções contextualizadas.",
+          "mode": "static",
+          "applies": "Quando há CSS/estilos customizados"
+        },
+        {
+          "id": "C39",
+          "weight": 2,
+          "name": "Manutenibilidade",
+          "unit": "Módulo de UI",
+          "test": "Identificar duplicação, hardcodes indevidos, dependências inconsistentes, código morto e fronteiras de estilos.",
+          "mode": "static",
+          "applies": "Sempre"
+        },
+        {
+          "id": "C40",
+          "weight": 2,
+          "name": "Integração com bibliotecas",
+          "unit": "Biblioteca/adaptador visual",
+          "test": "Verificar adaptação de third-party, tokens, variantes, versões e acessibilidade; evitar edições em vendor.",
+          "mode": "static",
+          "applies": "Quando há biblioteca externa"
+        },
+        {
+          "id": "C41",
+          "weight": 1,
+          "name": "Entrega e custo visual",
+          "unit": "Entrada/rota representativa de bundle",
+          "test": "Examinar CSS/UI duplicados, imports e assets desnecessários, carregamento de fontes e impacto percebido com evidência.",
+          "mode": "mixed",
+          "applies": "Sempre"
+        },
+        {
+          "id": "C42",
+          "weight": 1,
+          "name": "Segurança de personalização",
+          "unit": "Ponto de configuração visual/dados renderizados",
+          "test": "Verificar limites de CSS/HTML configurável, escaping e isolamento entre temas/tenants onde pertinente; não realizar pentest.",
+          "mode": "static",
+          "applies": "Quando há customização/conteúdo não confiável"
+        }
+      ]
+    },
+    {
+      "id": "D08",
+      "name": "Governança e garantia de qualidade",
+      "criteria": [
+        {
+          "id": "C43",
+          "weight": 2,
+          "name": "Documentação do DS",
+          "unit": "Contrato de documentação",
+          "test": "Verificar documentação atual e acessível de tokens, componentes, padrões, exceções e exemplos.",
+          "mode": "static",
+          "applies": "Sempre"
+        },
+        {
+          "id": "C44",
+          "weight": 1,
+          "name": "Responsabilidade e contribuição",
+          "unit": "Contrato de governança",
+          "test": "Identificar ownership, adoção, revisão, atualização e registro de exceções.",
+          "mode": "static",
+          "applies": "Sempre"
+        },
+        {
+          "id": "C45",
+          "weight": 1,
+          "name": "Versionamento e migração",
+          "unit": "Contrato de evolução",
+          "test": "Verificar compatibilidade, versionamento, mudanças e depreciação/migração quando necessárias.",
+          "mode": "static",
+          "applies": "Sempre"
+        },
+        {
+          "id": "C46",
+          "weight": 1,
+          "name": "Testes de componentes",
+          "unit": "Família de componente crítico",
+          "test": "Verificar existência e adequação de testes de variantes e estados, não presumir sucesso sem execução.",
+          "mode": "static",
+          "applies": "Sempre"
+        },
+        {
+          "id": "C47",
+          "weight": 1,
+          "name": "Regressão visual e acessibilidade",
+          "unit": "Fluxo/tela crítica",
+          "test": "Verificar mecanismos de regressão e acessibilidade e sua execução rastreável quando disponível.",
+          "mode": "static",
+          "applies": "Sempre"
+        },
+        {
+          "id": "C48",
+          "weight": 1,
+          "name": "Controle de aderência",
+          "unit": "Contrato de revisão/CI",
+          "test": "Verificar lint/testes/checks ou processo documentado que identifica novas violações e acompanha dívida.",
+          "mode": "static",
+          "applies": "Sempre"
+        }
+      ]
+    }
+  ],
+  "bands": [
+    {
+      "min": 0,
+      "label": "Muito ruim",
+      "color": "#B91C1C",
+      "emoji": "🔴"
+    },
+    {
+      "min": 40,
+      "label": "Ruim",
+      "color": "#C2410C",
+      "emoji": "🟠"
+    },
+    {
+      "min": 60,
+      "label": "Regular",
+      "color": "#FACC15",
+      "emoji": "🟡"
+    },
+    {
+      "min": 75,
+      "label": "Bom",
+      "color": "#15803D",
+      "emoji": "🟢"
+    },
+    {
+      "min": 90,
+      "label": "Excelente",
+      "color": "#1D4ED8",
+      "emoji": "🔵"
+    }
+  ]
+}
