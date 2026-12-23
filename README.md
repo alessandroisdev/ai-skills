@@ -157,7 +157,7 @@ Para forçar uma skill específica:
 - **Claude Code:** digite `/` + nome da skill — por exemplo `/design-tokens` (instalação manual) ou `/engineering-skills:design-tokens` (instalação via plugin).
 - **Qualquer interface:** mencione-a no pedido — *"Use a skill `rule-of-three` para avaliar estas duplicações."*
 
-Prompts prontos para cada skill estão em [`docs/COMANDOS.md`](docs/COMANDOS.md) — incluindo uma **auditoria completa** que aplica todas as skills ao projeto inteiro e entrega um relatório consolidado.
+Prompts prontos para cada skill estão em [`docs/COMANDOS.md`](docs/COMANDOS.md) — incluindo a **auditoria completa de engenharia** (discovery → auditoria → plano → implementação → homologação → registro) e a **normalização do frontend**.
 
 ### Tornar as skills obrigatórias no seu projeto (opcional)
 

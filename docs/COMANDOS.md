@@ -4,9 +4,163 @@ Os comandos abaixo são prompts textuais, não comandos de terminal. Cole-os no 
 
 No Claude Code, cada skill também pode ser chamada diretamente pelo nome: `/design-tokens`, `/dry-principle` etc. (instaladas via plugin, aparecem como `/engineering-skills:design-tokens`).
 
-## Auditoria completa (todas as skills)
+## Auditoria completa de engenharia
 
-Faça uma auditoria completa do projeto utilizando todas as skills instaladas: `architecture-consistency-audit` como fio condutor; `principle-of-least-astonishment`, `tesler-law-complexity`, `dry-principle`, `single-source-of-truth`, `separation-of-concerns`, `single-responsibility-principle` e `rule-of-three` para princípios de design; `action-class-pattern`, `query-reusability`, `validation-and-value-objects`, `api-contract-standardization` e `enum-state-management` para backend; `atomic-design`, `design-tokens`, `reusable-ui-components` e `centralized-http-client` para frontend; `code-quality-enforcement` para quality gates; `audit-design-system` para a interface; e `website-production-readiness` para segurança, SEO, acessibilidade, performance, privacidade e operação. Descubra stack, módulos e superfícies; aplique somente as skills pertinentes ao que existir e justifique as que não se aplicam. Opere em modo somente leitura. Classifique cada achado por severidade, impacto e evidência (arquivo:linha), agrupando por causa raiz e indicando a skill violada. Entregue um relatório consolidado com resumo executivo, nota por área, bloqueadores para produção, achados priorizados e plano incremental de correção com testes de aceitação. Não implemente correções sem autorização. Registre evidências, cobertura e limitações.
+Realize uma auditoria completa de engenharia de software do projeto, utilizando obrigatoriamente a skill `architecture-consistency-audit` como coordenadora das demais skills.
+
+### Objetivo
+
+Identificar e eliminar inconsistências arquiteturais, duplicações semânticas, componentes paralelos, comportamentos divergentes e violações dos padrões de engenharia estabelecidos.
+
+### Skills de frontend
+
+- `jakob-law-frontend` _(opcional — não incluída neste repositório; use se estiver instalada)_
+- `principle-of-least-astonishment`
+- `tesler-law-complexity`
+- `atomic-design`
+- `design-tokens`
+- `reusable-ui-components`
+
+### Skills de backend
+
+- `dry-principle`
+- `single-source-of-truth`
+- `separation-of-concerns`
+- `single-responsibility-principle`
+- `rule-of-three`
+
+### Skills de implementação
+
+- `action-class-pattern`
+- `query-reusability`
+- `validation-and-value-objects`
+- `api-contract-standardization`
+- `enum-state-management`
+- `centralized-http-client`
+
+### Governança
+
+- `code-quality-enforcement`
+- `architecture-consistency-audit`
+
+### Etapa 1 — Discovery
+
+Analise integralmente a arquitetura, documentação, ADRs, módulos, componentes, serviços, Actions, Models, Controllers, Form Requests, Enums, DTOs, Value Objects, APIs e testes.
+
+Identifique os padrões canônicos existentes.
+
+Não modifique arquivos nesta etapa.
+
+### Etapa 2 — Auditoria
+
+Identifique:
+
+- Regras de negócio duplicadas;
+- Componentes visualmente ou funcionalmente divergentes;
+- Formulários inconsistentes;
+- Consultas repetidas;
+- Validações divergentes;
+- Estados representados por strings mágicas;
+- Violações de responsabilidade única;
+- Acoplamento excessivo;
+- Contratos de API inconsistentes;
+- Clientes HTTP paralelos;
+- Problemas de responsividade;
+- Problemas de acessibilidade;
+- Ausência de testes;
+- Violações dos padrões documentados.
+
+Classifique os problemas como Critical, High, Medium ou Low.
+
+Para cada problema, apresente localização, evidência, princípio violado, impacto, solução proposta e critério de aceitação.
+
+### Etapa 3 — Plano de normalização
+
+Elabore um plano incremental de correção.
+
+Identifique dependências, riscos, consumidores afetados, estratégias de migração e testes necessários.
+
+Não proponha reescritas completas quando uma refatoração incremental for suficiente.
+
+Aguarde aprovação antes de iniciar alterações estruturais.
+
+### Etapa 4 — Implementação
+
+Após aprovação, execute as correções conforme o plano.
+
+Preserve integralmente as funcionalidades, regras de negócio, contratos, permissões, integrações, auditoria e isolamento multi-tenant.
+
+Reutilize os componentes e padrões canônicos existentes.
+
+### Etapa 5 — Homologação
+
+Execute os testes automatizados, análise estática, linting e validações de frontend disponíveis.
+
+Valide os fluxos reais pelo navegador quando possível.
+
+Não considere o trabalho concluído apenas porque o código compila.
+
+### Etapa 6 — Registro
+
+Atualize a documentação, roadmap, checklist, ADRs e registros técnicos conforme o padrão existente no projeto.
+
+Apresente os arquivos alterados, problemas corrigidos, testes executados, evidências, limitações e pendências.
+
+Não declare conclusão integral enquanto existirem problemas críticos ou critérios obrigatórios não verificados.
+
+## Normalização do frontend
+
+Utilize conjuntamente as skills:
+
+- `jakob-law-frontend` _(opcional — não incluída neste repositório; use se estiver instalada)_;
+- `principle-of-least-astonishment`;
+- `tesler-law-complexity`;
+- `atomic-design`;
+- `design-tokens`;
+- `reusable-ui-components`;
+- `dry-principle`;
+- `single-source-of-truth`;
+- `code-quality-enforcement`.
+
+Realize uma análise de consistência de todo o frontend do sistema.
+
+Identifique componentes que desempenham a mesma função, mas possuem implementações, estilos ou comportamentos diferentes.
+
+Analise especialmente:
+
+- Layouts;
+- Cabeçalhos;
+- Formulários;
+- Cards;
+- Tabs;
+- Botões;
+- Inputs;
+- Selects;
+- Tabelas;
+- Paginação;
+- Filtros;
+- Modais;
+- Diálogos de confirmação;
+- Toasts;
+- Alertas;
+- Uploads;
+- Estados de carregamento;
+- Estados vazios;
+- Mensagens de erro;
+- Navegação;
+- Responsividade.
+
+Identifique a implementação canônica de cada componente e normalize seus consumidores.
+
+Não crie um novo design system. Utilize o existente como fonte de verdade, corrigindo-o quando houver problemas comprovados.
+
+Elimine implementações paralelas injustificadas.
+
+Preserve todas as funcionalidades, permissões, integrações e regras de negócio.
+
+Valide o resultado em desktop, tablet e mobile, execute testes de regressão e registre evidências antes e depois.
+
+Atualize a documentação técnica e os registros de desenvolvimento conforme o padrão do projeto.
 
 ## Princípio da Menor Surpresa
 
