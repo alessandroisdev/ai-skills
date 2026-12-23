@@ -4,6 +4,10 @@ Os comandos abaixo são prompts textuais, não comandos de terminal. Cole-os no 
 
 No Claude Code, cada skill também pode ser chamada diretamente pelo nome: `/design-tokens`, `/dry-principle` etc. (instaladas via plugin, aparecem como `/engineering-skills:design-tokens`).
 
+## Auditoria completa (todas as skills)
+
+Faça uma auditoria completa do projeto utilizando todas as skills instaladas: `architecture-consistency-audit` como fio condutor; `principle-of-least-astonishment`, `tesler-law-complexity`, `dry-principle`, `single-source-of-truth`, `separation-of-concerns`, `single-responsibility-principle` e `rule-of-three` para princípios de design; `action-class-pattern`, `query-reusability`, `validation-and-value-objects`, `api-contract-standardization` e `enum-state-management` para backend; `atomic-design`, `design-tokens`, `reusable-ui-components` e `centralized-http-client` para frontend; `code-quality-enforcement` para quality gates; `audit-design-system` para a interface; e `website-production-readiness` para segurança, SEO, acessibilidade, performance, privacidade e operação. Descubra stack, módulos e superfícies; aplique somente as skills pertinentes ao que existir e justifique as que não se aplicam. Opere em modo somente leitura. Classifique cada achado por severidade, impacto e evidência (arquivo:linha), agrupando por causa raiz e indicando a skill violada. Entregue um relatório consolidado com resumo executivo, nota por área, bloqueadores para produção, achados priorizados e plano incremental de correção com testes de aceitação. Não implemente correções sem autorização. Registre evidências, cobertura e limitações.
+
 ## Princípio da Menor Surpresa
 
 Utilize a skill `principle-of-least-astonishment` no escopo solicitado. Analise as referências existentes, aplique suas diretrizes, preserve contratos e execute a validação prevista. Padronize confirmação, navegação, feedback, nomenclatura, erros e efeitos colaterais. Preserve contratos públicos; documente exceções. Registre evidências e limitações.
