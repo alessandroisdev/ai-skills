@@ -1,6 +1,8 @@
 # Comandos para agentes
 
-Os comandos abaixo são prompts textuais, não comandos de terminal.
+Os comandos abaixo são prompts textuais, não comandos de terminal. Cole-os no chat do Claude (ou de outro agente) delimitando o escopo — por exemplo, "no módulo de pedidos".
+
+No Claude Code, cada skill também pode ser chamada diretamente pelo nome: `/design-tokens`, `/dry-principle` etc. (instaladas via plugin, aparecem como `/engineering-skills:design-tokens`).
 
 ## Princípio da Menor Surpresa
 
@@ -73,3 +75,11 @@ Utilize a skill `code-quality-enforcement` no escopo solicitado. Analise as refe
 ## Auditoria de consistência arquitetural
 
 Utilize a skill `architecture-consistency-audit` no escopo solicitado. Analise as referências existentes, aplique suas diretrizes, preserve contratos e execute a validação prevista. Classifique achados por impacto e evidência; selecione skills pertinentes; proponha plano incremental, migração de consumidores e testes; implemente apenas no escopo autorizado. Registre evidências e limitações.
+
+## Auditoria de Design System
+
+Utilize a skill `audit-design-system` para auditar todo o projeto. Mapeie stack, rotas, componentes, tokens e estilos realmente carregados; aplique a rubrica completa; catalogue todas as inconsistências comprovadas com evidência; gere a nota com `scripts/report.py` e entregue relatórios Markdown, HTML e JSON. Em reauditoria, compare com a auditoria anterior usando a mesma rubrica e escopo. Registre evidências e limitações.
+
+## Prontidão para produção
+
+Utilize a skill `website-production-readiness` no escopo solicitado. Audite, implemente e verifique segurança, deploy, SEO, acessibilidade, privacidade, performance, conversão e resiliência operacional antes do release. Classifique bloqueadores, corrija apenas no escopo autorizado e registre evidências e limitações.

@@ -5,7 +5,7 @@ sys.dont_write_bytecode=True
 import report, inventory
 
 def fixture():
-    a=json.loads((report.ROOT/"assets/assessment-template.json").read_text())
+    a=json.loads((report.ROOT/"assets/assessment-template.json").read_text(encoding="utf-8"))
     a.update(project_id="fixture",scope_key="same-scope",baseline_key="same-baseline",run_id="1",date="2026-01-01",revision="demo",scope="fixture",baseline="fixture",coverage_manifest="coverage.json")
     for c in a["criteria"]:
         c.update(status="assessed",universe_key=c["id"]+"-units",manifest="units.json",evidence=["fixture:1"],notes="",**{"pass":1})

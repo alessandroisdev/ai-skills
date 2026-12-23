@@ -1,0 +1,21 @@
+{
+  "name": "ai-skills",
+  "owner": {
+    "name": "Alessandro Souza",
+    "url": "https://github.com/alessandroisdev"
+  },
+  "metadata": {
+    "description": "Skills de engenharia de software em pt-BR para o Claude Code e o Claude.ai.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "engineering-skills",
+      "source": "./",
+      "description": "20 skills de engenharia: princípios de design, padrões Laravel, frontend, quality gates e auditorias de arquitetura, Design System e prontidão para produção.",
+      "version": "1.0.0",
+      "category": "development",
+      "homepage": "https://github.com/alessandroisdev/ai-skills"
+    }
+  ]
+}

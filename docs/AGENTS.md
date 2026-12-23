@@ -1,6 +1,6 @@
 # Engineering Standards
 
-Antes de qualquer alteração, consulte as skills pertinentes ao escopo. Para frontend, aplique também `jakob-law-frontend` (instalada separadamente). Para auditorias transversais, utilize `architecture-consistency-audit`.
+Antes de qualquer alteração, consulte as skills pertinentes ao escopo. Para auditorias transversais, utilize `architecture-consistency-audit`.
 
 - `principle-of-least-astonishment`: obrigatória em tarefas relacionadas a interfaces, APIs, comandos e comportamentos equivalentes.
 - `tesler-law-complexity`: obrigatória em tarefas relacionadas a complexidade repetida em componentes, serviços e fluxos.
@@ -20,5 +20,7 @@ Antes de qualquer alteração, consulte as skills pertinentes ao escopo. Para fr
 - `centralized-http-client`: obrigatória em tarefas relacionadas a fetch, Axios, APIs e feedback assíncrono.
 - `code-quality-enforcement`: obrigatória em tarefas relacionadas a linting, análise estática, testes e CI.
 - `architecture-consistency-audit`: obrigatória em tarefas relacionadas a auditoria transversal, normalização e refatoração.
+- `audit-design-system`: obrigatória em auditorias de Design System, consistência de UI/UX e reauditorias de interface.
+- `website-production-readiness`: obrigatória antes de releases, em revisões de segurança e ao preparar sites ou SaaS públicos para produção.
 
-Preserve segurança, acessibilidade, contratos e regras de negócio. Reutilize padrões existentes quando adequados; não perpetue falhas. Evite abstração prematura. Em conflitos, documente a decisão. Execute quality gates disponíveis, registre evidências e não declare testes não executados. Se uma skill estiver indisponível, informe a limitação. Incorpore estas instruções ao AGENTS.md existente sem sobrescrevê-lo.
+Preserve segurança, acessibilidade, contratos e regras de negócio. Reutilize padrões existentes quando adequados; não perpetue falhas. Evite abstração prematura. Em conflitos, documente a decisão. Execute quality gates disponíveis, registre evidências e não declare testes não executados. Se uma skill estiver indisponível, informe a limitação. Incorpore estas instruções ao `CLAUDE.md` (Claude Code) ou `AGENTS.md` (outros agentes) existente sem sobrescrevê-lo.

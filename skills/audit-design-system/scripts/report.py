@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Validate and score an evidence-based design-system assessment; export reports."""
-import argparse, datetime, json, re
+import argparse, datetime, json, re, sys
 from decimal import Decimal, ROUND_HALF_UP
 from fractions import Fraction
 from html import escape
@@ -267,6 +267,7 @@ def html(a):
 </style></head><body><main>"""+''.join(body)+"</main></body></html>"
 
 def main():
+    if hasattr(sys.stdout,"reconfigure"): sys.stdout.reconfigure(encoding="utf-8",errors="replace")
     p=argparse.ArgumentParser(description=__doc__); p.add_argument("input",type=Path); p.add_argument("--out",required=True,type=Path); p.add_argument("--previous",type=Path)
     args=p.parse_args()
     try:
