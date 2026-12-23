@@ -2,6 +2,7 @@
   "name": "engineering-skills",
   "version": "1.0.1",
   "description": "20 skills de engenharia de software em pt-BR: princípios de design (DRY, SRP, SoC, SSOT, Regra dos Três, Menor Surpresa, Lei de Tesler), padrões Laravel (Actions, queries, validação, enums, contratos de API), frontend (Atomic Design, Design Tokens, componentes, cliente HTTP), quality gates e auditorias (arquitetura, Design System, prontidão para produção).",
+  "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Alessandro Souza",
     "url": "https://github.com/alessandroisdev"
